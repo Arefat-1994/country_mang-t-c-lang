@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\CountryManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3F0B38C-A974-49A4-AB67-276ABE55EA87}|DataStore.cs\\DataStore.cs.csproj|c:\\users\\user\\desktop\\countrymanager\\datastore.cs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3F0B38C-A974-49A4-AB67-276ABE55EA87}|DataStore.cs\\DataStore.cs.csproj|solutionrelative:datastore.cs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92F662CF-ECE7-4A94-93AC-07221EE5A9CF}|DataStories.cs\\DataStories.cs.csproj|c:\\users\\user\\desktop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35EC26B2-AA22-457E-81ED-159DF59D1AD3}|country.cs\\country.cs.csproj|c:\\users\\user\\desktop\\countrymanager\\country.cs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35EC26B2-AA22-457E-81ED-159DF59D1AD3}|country.cs\\country.cs.csproj|solutionrelative:country.cs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Program.cs",
+              "RelativeToolTip": "..\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:25:15.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CountryManager\\DataStore.cs\\Program.cs",
+              "RelativeDocumentMoniker": "DataStore.cs\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CountryManager\\DataStore.cs\\Program.cs*",
+              "RelativeToolTip": "DataStore.cs\\Program.cs*",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:23:36.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CountryManager\\country.cs\\Program.cs",
+              "RelativeDocumentMoniker": "country.cs\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CountryManager\\country.cs\\Program.cs*",
+              "RelativeToolTip": "country.cs\\Program.cs*",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:21:38.518Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

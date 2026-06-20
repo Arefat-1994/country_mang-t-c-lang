@@ -1,0 +1,132 @@
+[2025-10-09 07:36:03] System Start: Initializing ModularCountrySystems
+[2025-10-09 07:36:03] Project Logic Split: Demonstrating linker behavior across 5 modules (.c files).
+[2025-10-09 07:36:03] Data Initialization complete.
+[2025-10-09 07:36:03] Calculating regional statistics.
+[2025-10-09 07:36:03] Sorting countries by GDP (Descending).
+[2025-10-09 07:36:03] Sorting countries by Population (Descending).
+[2025-10-09 07:36:03] Sorting countries by Name (Alphabetical).
+[2025-10-09 07:36:03] System Shutdown: Operations complete.
+[2025-10-09 07:51:18] System Start: Initializing ModularCountrySystems
+[2025-10-09 07:51:18] Project Logic Split: Demonstrating linker behavior across 5 modules (.c files).
+[2025-10-09 07:51:18] Data Initialization complete.
+[2025-10-09 07:51:18] Calculating regional statistics.
+[2025-10-09 07:51:18] Sorting countries by GDP (Descending).
+[2025-10-09 07:51:18] Sorting countries by Population (Descending).
+[2025-10-09 07:51:18] Sorting countries by Name (Alphabetical).
+[2025-10-09 07:51:18] System Shutdown: Operations complete.
+[2025-10-09 07:52:51] System Start: Initializing ModularCountrySystems
+[2025-10-09 07:52:51] Project Logic Split: Demonstrating linker behavior across 5 modules (.c files).
+[2025-10-09 07:52:51] Data Initialization complete.
+[2025-10-09 07:52:51] Calculating regional statistics.
+[2025-10-09 07:52:51] Sorting countries by GDP (Descending).
+[2025-10-09 07:52:51] Sorting countries by Population (Descending).
+[2025-10-09 07:52:51] Sorting countries by Name (Alphabetical).
+[2025-10-09 07:52:51] System Shutdown: Operations complete.
+[2025-10-09 07:55:37] System Start: Initializing ModularCountrySystems
+[2025-10-09 07:55:37] Project Logic Split: Demonstrating linker behavior across 5 modules (.c files).
+[2025-10-09 07:55:37] Data Initialization complete.
+[2025-10-09 07:55:37] Calculating regional statistics.
+[2025-10-09 07:55:37] Sorting countries by GDP (Descending).
+[2025-10-09 07:55:37] Sorting countries by Population (Descending).
+[2025-10-09 07:55:37] Sorting countries by Name (Alphabetical).
+[2025-10-09 07:55:37] System Shutdown: Operations complete.
+[2025-10-09 09:09:23] System Start: Initializing ModularCountrySystems
+[2025-10-09 09:09:23] Project Logic Split: Demonstrating linker behavior across 5 modules (.c files).
+[2025-10-09 09:09:23] Data Initialization complete.
+[2025-10-09 09:09:23] Calculating regional statistics.
+[2025-10-09 09:09:23] Sorting countries by GDP (Descending).
+[2025-10-09 09:09:23] Sorting countries by Population (Descending).
+[2025-10-09 09:09:23] Sorting countries by Name (Alphabetical).
+[2025-10-09 09:09:23] System Shutdown: Operations complete.
+[2025-10-09 09:33:41] System Start: Initializing ModularCountrySystems
+[2025-10-09 09:33:41] Project Logic Split: Demonstrating linker behavior across 5 modules (.c files).
+[2025-10-09 09:33:41] Data Initialization complete.
+[2025-10-09 09:33:41] Calculating regional statistics.
+[2025-10-09 09:33:41] Sorting countries by GDP (Descending).
+[2025-10-09 09:33:41] Sorting countries by Population (Descending).
+[2025-10-09 09:33:41] Sorting countries by Name (Alphabetical).
+[2025-10-09 09:33:41] System Shutdown: Operations complete.
+[2025-10-09 11:15:48] System Start: Initializing ModularCountrySystems
+[2025-10-09 11:15:48] Project Logic Split: Demonstrating linker behavior across 5 modules (.c files).
+[2025-10-09 11:15:48] Data Initialization complete.
+[2025-10-09 11:15:48] Calculating regional statistics.
+[2025-10-09 11:15:49] Sorting countries by GDP (Descending).
+[2025-10-09 11:15:49] Sorting countries by Population (Descending).
+[2025-10-09 11:15:50] Sorting countries by Name (Alphabetical).
+[2025-10-09 11:15:50] System Shutdown: Operations complete.
+[2025-10-09 11:17:15] System Start: Initializing ModularCountrySystems
+[2025-10-09 11:17:15] Project Logic Split: Demonstrating linker behavior across 5 modules (.c files).
+[2025-10-09 11:17:15] Data Initialization complete.
+[2025-10-09 11:17:16] Calculating regional statistics.
+[2025-10-09 11:17:16] Sorting countries by GDP (Descending).
+[2025-10-09 11:17:17] Sorting countries by Population (Descending).
+[2025-10-09 11:17:18] Sorting countries by Name (Alphabetical).
+[2025-10-09 11:17:18] System Shutdown: Operations complete.
+[2025-10-09 11:21:18] System Start: Initializing ModularCountrySystems
+[2025-10-09 11:21:18] Project Logic Split: Demonstrating linker behavior across 5 modules (.c files).
+[2025-10-09 11:21:18] Data Initialization complete.
+[2025-10-09 11:21:18] Calculating regional statistics.
+[2025-10-09 11:21:18] Sorting countries by GDP (Descending).
+[2025-10-09 11:21:19] Sorting countries by Population (Descending).
+[2025-10-09 11:21:20] Sorting countries by Name (Alphabetical).
+[2025-10-09 11:21:20] System Shutdown: Operations complete.
+[2025-10-09 11:22:33] System Start: Initializing ModularCountrySystems
+[2025-10-09 11:22:33] Data Initialization complete.
+[2025-10-09 11:22:52] Calculating regional statistics.
+[2025-10-09 11:23:01] Sorting countries by GDP (Descending).
+[2025-10-09 11:23:22] Sorting countries by Population (Descending).
+[2025-10-09 11:23:30] Sorting countries by Name (Alphabetical).
+[2025-10-09 11:23:34] System Shutdown: Operations complete.
+[2025-10-09 11:24:55] System Start: Initializing ModularCountrySystems
+[2025-10-09 11:24:55] Data Initialization complete.
+[2025-10-09 11:25:11] Calculating regional statistics.
+[2025-10-09 11:25:29] Sorting countries by GDP (Descending).
+[2025-10-09 11:26:32] Sorting countries by Name (Alphabetical).
+[2025-10-09 21:58:17] System Start: Initializing ModularCountrySystems
+[2025-10-09 21:58:17] Data Initialization complete.
+[2025-10-09 21:59:29] Sorting countries by Population (Descending).
+[2025-10-10 10:21:12] System Start: Initializing ModularCountrySystems
+[2025-10-10 10:21:12] Data Initialization complete.
+[2025-10-10 10:22:47] Calculating regional statistics.
+[2025-10-10 10:23:59] Sorting countries by Population (Descending).
+[2025-10-10 10:25:10] Sorting countries by GDP (Descending).
+[2025-10-10 10:27:11] System Shutdown: Operations complete.
+[2025-10-10 10:29:58] System Start: Initializing ModularCountrySystems
+[2025-10-10 10:29:58] Data Initialization complete.
+[2025-10-10 10:30:03] System Shutdown: Operations complete.
+[2025-10-10 10:30:27] System Start: Initializing ModularCountrySystems
+[2025-10-10 10:30:27] Data Initialization complete.
+[2025-10-10 10:30:30] System Shutdown: Operations complete.
+[2025-10-15 09:45:23] System Start: Initializing ModularCountrySystems
+[2025-10-15 09:45:23] Data Initialization complete.
+[2025-10-15 09:48:54] System Shutdown: Operations complete.
+[2025-10-15 09:49:48] System Start: Initializing ModularCountrySystems
+[2025-10-15 09:49:48] Data Initialization complete.
+[2025-10-15 09:50:54] System Shutdown: Operations complete.
+[2025-10-15 10:26:09] System Start: Initializing ModularCountrySystems
+[2025-10-15 10:26:09] Data Initialization complete.
+[2025-10-15 10:40:37] System Start: Initializing ModularCountrySystems
+[2025-10-15 10:40:37] Data Initialization complete.
+[2025-10-15 11:18:37] Calculating regional statistics.
+[2025-10-15 11:19:43] Calculating regional statistics.
+[2025-10-15 11:21:19] Sorting countries by GDP (Descending).
+[2025-10-15 11:31:15] Sorting countries by Name (Alphabetical).
+[2025-10-15 11:31:28] Sorting countries by Name (Alphabetical).
+[2025-10-16 17:38:21] System Start: Initializing ModularCountrySystems
+[2025-10-16 17:38:21] Data Initialization complete.
+[2025-10-16 17:38:28] Sorting countries by Name (Alphabetical).
+[2025-10-16 17:39:00] Sorting countries by Population (Descending).
+[2025-10-16 17:40:32] Calculating regional statistics.
+[2025-10-16 17:41:18] Sorting countries by GDP (Descending).
+[2025-12-17 08:48:06] System Start: Initializing ModularCountrySystems
+[2025-12-17 08:48:06] Data Initialization complete.
+[2025-12-17 08:48:47] Calculating regional statistics.
+[2025-12-17 08:49:02] Sorting countries by GDP (Descending).
+[2025-12-17 08:49:13] Sorting countries by Population (Descending).
+[2025-12-17 08:49:18] Sorting countries by Name (Alphabetical).
+[2025-12-17 08:49:28] System Shutdown: Operations complete.
+[2025-12-17 08:50:46] System Start: Initializing ModularCountrySystems
+[2025-12-17 08:50:46] Data Initialization complete.
+[2025-12-17 09:20:53] System Start: Initializing ModularCountrySystems
+[2025-12-17 09:20:53] Data Initialization complete.
+[2025-12-17 09:22:26] System Shutdown: Operations complete.
